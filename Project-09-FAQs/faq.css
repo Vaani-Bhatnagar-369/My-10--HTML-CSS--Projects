@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  color: #333;
+}
+
+header {
+  background-color: #ff7675;
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  font-family: 'Kanit', sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+main {
+  padding: 2rem;
+}
+
+.faq-section {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.faq-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.faq-list li {
+  margin-bottom: 2rem;
+  background-color: #f1f2f6;
+  border-left: 5px solid #ff6b81;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.faq-list li:hover {
+  transform: scale(1.02);
+  background-color: #ffeaa7;
+}
+
+.faq-list h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #d63031;
+  font-weight: bold;
+}
+
+.faq-list p {
+  font-size: 1rem;
+  color: #2d3436;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #fab1a0;
+  font-weight: bold;
+  color: white;
+}

@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500&family=Quicksand:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(to right, #fff1f9, #e3f6ff);
+  background-image: url('https://i.imgur.com/z2nZ7U2.png');
+  background-repeat: repeat;
+  background-size: 400px;
+  color: #444;
+  overflow-x: hidden;
+}
+
+header {
+  background: linear-gradient(to right, #fef3ff, #e0eaff);
+  text-align: center;
+  padding: 3rem 1rem;
+  font-family: 'Great Vibes', cursive;
+  color: #b30086;
+  position: relative;
+}
+
+header::after {
+  content: "💎";
+  font-size: 2rem;
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  animation: floatGem 4s ease-in-out infinite;
+}
+
+@keyframes floatGem {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+header h1 {
+  font-size: 3.5rem;
+  margin: 0.2rem 0;
+  text-shadow: 1px 1px #ffccff;
+}
+
+header p {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  color: #4d004d;
+  margin-top: 0.5rem;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 3rem 2rem;
+  gap: 2.5rem;
+}
+
+.product-card {
+  background: linear-gradient(135deg, #ffffff 10%, #fff0fa 100%);
+  border: 3px solid #ffd9f2;
+  border-radius: 25px;
+  width: 300px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 10px 20px rgba(255, 105, 180, 0.1);
+  position: relative;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 15px 25px rgba(255, 105, 180, 0.3);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+  border: 2px solid #ffe6fa;
+}
+
+.product-card h2 {
+  color: #c71585;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.product-card p {
+  font-size: 1rem;
+  color: #5a5a5a;
+  margin-bottom: 0.6rem;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #e91e63;
+  display: block;
+  margin: 0.5rem 0;
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  background: linear-gradient(to right, #ff85c1, #fca3ec);
+  border: none;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: linear-gradient(to right, #f06292, #ec407a);
+  transform: scale(1.05);
+}
+
+.sold-out {
+  opacity: 0.7;
+  position: relative;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.9rem;
+  background-color: #ffdde0;
+  color: #b30000;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+footer {
+  background: linear-gradient(to right, #fff6f9, #eaf4ff);
+  text-align: center;
+  padding: 1.2rem;
+  font-size: 0.9rem;
+  color: #555;
+  font-family: 'Quicksand', sans-serif;
+  border-top: 2px dashed #ffd6f0;
+}
+
+/* Floating pearls and sparkles */
+body::before {
+  content: "✨💠✨";
+  font-size: 2rem;
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  animation: sparkle 5s infinite linear;
+  opacity: 0.6;
+}
+
+body::after {
+  content: "💎💫💎";
+  font-size: 2rem;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  animation: sparkle 6s infinite ease-in-out;
+  opacity: 0.5;
+}
+
+@keyframes sparkle {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.2); }
+  100% { transform: rotate(360deg) scale(1); }
+}

@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(45deg, #7f53ac, #647dee);
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  font-size: 3rem;
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+}
+
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.card {
+  background: linear-gradient(145deg, #3a3d99, #6b48ff);
+  border-radius: 15px;
+  padding: 2rem;
+  width: 300px;
+  color: white;
+  box-shadow: 0 0 15px rgba(133, 86, 255, 0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1), transparent 70%);
+  animation: rotate 10s linear infinite;
+}
+
+@keyframes rotate {
+  0% { transform: rotate(0deg);}
+  100% { transform: rotate(360deg);}
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(173, 216, 255, 0.7);
+}
+
+.card h2 {
+  font-family: 'Bebas Neue', cursive;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #ffe9fd;
+}
+
+.card p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+@media screen and (max-width: 1024px) {
+  .card {
+    width: 80%;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .services {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
